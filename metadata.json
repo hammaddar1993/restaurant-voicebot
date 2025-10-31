@@ -1,0 +1,7 @@
+{
+  "name": "Resto - Restaurant Assistant",
+  "description": "A voice-powered restaurant chatbot that acts as a virtual waiter, taking orders, making reservations, and handling complaints using real-time conversation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
